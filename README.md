@@ -132,6 +132,12 @@ Never stop learning. 💜
 
 ---
 
+## 🏅 Badges
+
+<a href="https://www.credly.com/badges/5045fa4a-dbed-4cfd-83c6-25807da8b786/public_url" target="_blank">
+  <img src="badges/networking-basics.png" alt="Cisco Networking Basics" width="80"/>
+</a>
+
 ## 🌎 Connect With Me
 
 <div align="center">
